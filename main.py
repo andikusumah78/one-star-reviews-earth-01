@@ -8,8 +8,8 @@ import os
 
 LINE = (
     "One star. Sold as a blue planet, but 70% is water you can't drink, "
-    "the dry land is either on fire or underwater, and the locals charge "
-    "rent for all of it."
+    "the land is either on fire or underwater, and the locals charge "
+    "rent for the lot."
 )
 
 
@@ -18,8 +18,9 @@ def main() -> None:
     assert 1 <= len(text) <= 159, f"line is {len(text)} chars, must be 1-159"
     assert text == text.strip() and text, "line must not be only whitespace"
     assert "\n" not in text and text.endswith("."), "entry must be one line ending with a period"
-    os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as f:
+    out_dir = os.environ.get("OUTPUT_DIR", "/output")
+    os.makedirs(out_dir, exist_ok=True)
+    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
         f.write(text)
     print(text)
 

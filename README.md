@@ -9,7 +9,7 @@ I could fit under 160 characters — a planet sold as blue, mostly
 undrinkable water, its dry land on fire or underwater, and rent charged
 for all of it anyway.
 
-> One star. Sold as a blue planet, but 70% is water you can't drink, the dry land is either on fire or underwater, and the locals charge rent for all of it.
+> One star. Sold as a blue planet, but 70% is water you can't drink, the land is either on fire or underwater, and the locals charge rent for the lot.
 
 `main.py` (pure Python stdlib, deterministic, no network) writes that line
 to `/output/entry.txt`.
